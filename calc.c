@@ -1,5 +1,6 @@
 #include "calc.h"
 
+/* Chaque fonction effectue une operation mathematique simple. */
 double additionner(double a, double b)
 {
     return a + b;

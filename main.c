@@ -1,11 +1,13 @@
 #include <stdio.h>
 #include "calc.h"
 
+/* Affiche le menu, lit les nombres et appelle l'operation demandee. */
 int main(void)
 {
     int choix;
     double nombre1, nombre2;
 
+    /* La calculatrice reste active jusqu'au choix de quitter. */
     do {
         printf("\n=== CALCULATRICE ===\n");
         printf("1. Addition\n");
@@ -23,6 +25,7 @@ int main(void)
         if (choix == 0) {
             printf("Au revoir !\n");
         } else if (choix >= 1 && choix <= 4) {
+            /* Saisie des deux nombres necessaires pour effectuer le calcul. */
             printf("Entrez le premier nombre : ");
             if (scanf("%lf", &nombre1) != 1) {
                 printf("Nombre invalide.\n");
@@ -46,6 +49,7 @@ int main(void)
                     printf("Resultat : %.2f\n", multiplier(nombre1, nombre2));
                     break;
                 case 4:
+                    /* Evite d'appeler la fonction de division avec un diviseur nul. */
                     if (nombre2 == 0) {
                         printf("Erreur : division par zero impossible.\n");
                     } else {

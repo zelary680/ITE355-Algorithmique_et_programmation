@@ -1,7 +1,7 @@
 #ifndef CALC_H
 #define CALC_H
 
-/* Fonctions de calcul */
+/* Prototypes des operations implementees dans calc.c. */
 double additionner(double a, double b);
 double soustraire(double a, double b);
 double multiplier(double a, double b);
